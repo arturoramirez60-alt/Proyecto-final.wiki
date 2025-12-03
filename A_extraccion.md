@@ -1,1 +1,0 @@
-Documentacion de la carpeta A_extraccion
